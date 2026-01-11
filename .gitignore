@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.venv
+node_modules/
+
+# Large / generated files
+backend/models/*.h5
+backend/models/*.keras
+backend/models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
